@@ -1,0 +1,284 @@
+/* Nelium Multilingual Frontend Styles */
+
+/* Language Switcher Base Styles */
+.nelium-language-switcher {
+    font-family: inherit;
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown Style */
+.nelium-language-switcher.nelium-dropdown {
+    min-width: 150px;
+}
+
+.nelium-language-select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    appearance: none;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 5"><path fill="%23666" d="M2 0L0 2h4zm0 5L0 3h4z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 12px;
+    padding-right: 30px;
+}
+
+.nelium-language-select:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 1px #0073aa;
+}
+
+/* List Style */
+.nelium-language-switcher.nelium-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nelium-language-switcher.nelium-list .nelium-language-item {
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+
+.nelium-language-switcher.nelium-list .nelium-language-item:last-child {
+    margin-right: 0;
+}
+
+.nelium-language-switcher.nelium-list .nelium-language-link {
+    display: flex;
+    align-items: center;
+    padding: 6px 12px;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.nelium-language-switcher.nelium-list .nelium-language-link:hover {
+    background: #f5f5f5;
+    border-color: #0073aa;
+    color: #0073aa;
+}
+
+.nelium-language-switcher.nelium-list .nelium-language-item.current .nelium-language-link {
+    background: #0073aa;
+    border-color: #0073aa;
+    color: #fff;
+}
+
+/* Flags Style */
+.nelium-language-switcher.nelium-flags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.nelium-flag-link {
+    display: flex;
+    align-items: center;
+    padding: 6px 8px;
+    text-decoration: none;
+    border-radius: 4px;
+    background: #fff;
+    border: 1px solid #ddd;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.nelium-flag-link:hover {
+    background: #f5f5f5;
+    border-color: #0073aa;
+    transform: translateY(-1px);
+}
+
+.nelium-flag-link.current {
+    background: #0073aa;
+    border-color: #0073aa;
+    color: #fff;
+}
+
+/* Menu Style */
+.nelium-language-switcher.nelium-menu {
+    position: relative;
+}
+
+.nelium-current-language {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.nelium-current-language:after {
+    content: '▼';
+    margin-left: 8px;
+    font-size: 10px;
+    transition: transform 0.3s ease;
+}
+
+.nelium-language-switcher.nelium-menu:hover .nelium-current-language:after {
+    transform: rotate(180deg);
+}
+
+.nelium-language-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 4px 4px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.nelium-language-switcher.nelium-menu:hover .nelium-language-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.nelium-language-dropdown li {
+    border-bottom: 1px solid #eee;
+}
+
+.nelium-language-dropdown li:last-child {
+    border-bottom: none;
+}
+
+.nelium-language-dropdown a {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: #333;
+    transition: background 0.3s ease;
+}
+
+.nelium-language-dropdown a:hover {
+    background: #f5f5f5;
+    color: #0073aa;
+}
+
+/* Flag Styles */
+.nelium-flag {
+    display: inline-block;
+    width: 20px;
+    height: 15px;
+    margin-right: 6px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+/* Language Names */
+.nelium-language-name,
+.nelium-language-code {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Widget Specific Styles */
+.widget .nelium-language-switcher {
+    width: 100%;
+}
+
+.widget .nelium-language-select {
+    width: 100%;
+}
+
+.widget .nelium-language-switcher.nelium-list .nelium-language-item {
+    display: block;
+    margin-right: 0;
+    margin-bottom: 8px;
+}
+
+.widget .nelium-language-switcher.nelium-list .nelium-language-link {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.widget .nelium-language-switcher.nelium-flags {
+    justify-content: center;
+}
+
+/* Menu Integration */
+.menu-item-language-switcher {
+    position: relative;
+}
+
+.menu-item-language-switcher .nelium-language-switcher {
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nelium-language-switcher.nelium-list .nelium-language-item {
+        display: block;
+        margin-right: 0;
+        margin-bottom: 8px;
+    }
+    
+    .nelium-language-switcher.nelium-flags {
+        justify-content: center;
+    }
+    
+    .nelium-language-dropdown {
+        position: fixed;
+        top: auto;
+        left: 10px;
+        right: 10px;
+        width: auto;
+    }
+}
+
+/* Loading State */
+.nelium-language-switcher.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Accessibility */
+.nelium-language-switcher a:focus,
+.nelium-language-select:focus {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+/* RTL Support */
+.rtl .nelium-flag {
+    margin-right: 0;
+    margin-left: 6px;
+}
+
+.rtl .nelium-language-select {
+    background-position: left 8px center;
+    padding-left: 30px;
+    padding-right: 12px;
+}
+
+.rtl .nelium-current-language:after {
+    margin-left: 0;
+    margin-right: 8px;
+}

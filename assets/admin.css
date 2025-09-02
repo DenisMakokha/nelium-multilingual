@@ -1,0 +1,1868 @@
+/* Nelium Multilingual Admin Styles */
+
+/* Reset and base styles */
+.nelium-dashboard,
+.nelium-dashboard * {
+    box-sizing: border-box;
+}
+
+.nelium-dashboard {
+    max-width: 1400px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Modern Status Banner */
+.nelium-status-banner {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 32px;
+    box-shadow: 0 8px 32px rgba(102, 126, 234, 0.15);
+    color: white;
+}
+
+.nelium-status-banner.warning {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.nelium-banner-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nelium-banner-content .dashicons {
+    font-size: 32px;
+    width: 32px;
+    height: 32px;
+    opacity: 0.9;
+}
+
+.nelium-banner-content h3 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nelium-banner-content p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 14px;
+}
+
+.nelium-banner-actions {
+    margin-left: auto;
+    display: flex;
+    gap: 12px;
+}
+
+.nelium-banner-actions .button {
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nelium-banner-actions .button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-1px);
+}
+
+/* Modern Stats Grid */
+.nelium-main-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.nelium-stat-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.nelium-stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
+}
+
+.nelium-stat-card.primary {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    color: white;
+    border: 1px solid rgba(79, 70, 229, 0.2);
+}
+
+.nelium-stat-card.primary .nelium-stat-header .dashicons {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.nelium-stat-card.primary .nelium-stat-header h3 {
+    color: white !important;
+}
+
+.nelium-stat-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.nelium-stat-header .dashicons {
+    font-size: 24px;
+    width: 24px;
+    height: 24px;
+    color: #667eea;
+}
+
+.nelium-stat-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: inherit;
+}
+
+.nelium-stat-number {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 8px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.nelium-stat-card.primary .nelium-stat-number {
+    color: white;
+    background: none;
+    -webkit-text-fill-color: white;
+}
+
+.nelium-stat-detail {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 16px;
+}
+
+.nelium-stat-card.primary .nelium-stat-detail {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Progress bars and charts */
+.nelium-stat-progress {
+    margin-top: 16px;
+}
+
+.nelium-progress-bar {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    height: 8px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.nelium-stat-card.primary .nelium-progress-bar {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.nelium-progress-fill {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    height: 100%;
+    border-radius: 8px;
+    transition: width 0.6s ease;
+}
+
+.nelium-stat-card.primary .nelium-progress-fill {
+    background: white;
+}
+
+.nelium-stat-trend {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.nelium-stat-trend.up {
+    color: #10b981;
+}
+
+.nelium-stat-trend.down {
+    color: #ef4444;
+}
+
+.nelium-stat-card.primary .nelium-stat-trend {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Language breakdown */
+.nelium-language-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nelium-lang-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.nelium-lang-item.more {
+    font-style: italic;
+    opacity: 0.7;
+}
+
+.nelium-flag {
+    width: 16px;
+    height: 12px;
+    background-size: cover;
+    border-radius: 2px;
+    flex-shrink: 0;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Enhanced Flag Sprites */
+.nelium-flag-en {
+    background: linear-gradient(to bottom, #012169 33%, #fff 33%, #fff 66%, #c8102e 66%);
+    position: relative;
+}
+
+.nelium-flag-en::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        linear-gradient(45deg, transparent 40%, #c8102e 40%, #c8102e 45%, transparent 45%),
+        linear-gradient(-45deg, transparent 40%, #c8102e 40%, #c8102e 45%, transparent 45%),
+        linear-gradient(45deg, transparent 55%, #c8102e 55%, #c8102e 60%, transparent 60%),
+        linear-gradient(-45deg, transparent 55%, #c8102e 55%, #c8102e 60%, transparent 60%);
+}
+
+.nelium-flag-de {
+    background: linear-gradient(to bottom, #000 33%, #dd0000 33%, #dd0000 66%, #ffce00 66%);
+}
+
+.nelium-flag-fr {
+    background: linear-gradient(to right, #002395 33%, #fff 33%, #fff 66%, #ed2939 66%);
+}
+
+.nelium-flag-es {
+    background: linear-gradient(to bottom, #aa151b 25%, #f1bf00 25%, #f1bf00 75%, #aa151b 75%);
+}
+
+.nelium-flag-it {
+    background: linear-gradient(to right, #009246 33%, #fff 33%, #fff 66%, #ce2b37 66%);
+}
+
+.nelium-flag-pt {
+    background: linear-gradient(to right, #046a38 40%, #da020e 40%);
+}
+
+.nelium-flag-ru {
+    background: linear-gradient(to bottom, #fff 33%, #0039a6 33%, #0039a6 66%, #d52b1e 66%);
+}
+
+.nelium-flag-zh {
+    background: #de2910;
+    position: relative;
+}
+
+.nelium-flag-zh::after {
+    content: '★';
+    position: absolute;
+    top: 1px;
+    left: 2px;
+    color: #ffde00;
+    font-size: 6px;
+}
+
+.nelium-flag-ja {
+    background: #fff;
+    position: relative;
+}
+
+.nelium-flag-ja::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    width: 8px;
+    height: 8px;
+    background: #bc002d;
+    border-radius: 50%;
+}
+
+.nelium-flag-ko {
+    background: #fff;
+    position: relative;
+}
+
+.nelium-flag-ko::after {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 10px;
+    height: 6px;
+    background: 
+        radial-gradient(circle at 30% 50%, #c60c30 30%, transparent 30%),
+        radial-gradient(circle at 70% 50%, #003478 30%, transparent 30%);
+}
+
+.nelium-flag-ar {
+    background: linear-gradient(to bottom, #000 33%, #fff 33%, #fff 66%, #ce1126 66%);
+}
+
+.nelium-flag-hi {
+    background: linear-gradient(to bottom, #ff9933 33%, #fff 33%, #fff 66%, #138808 66%);
+    position: relative;
+}
+
+.nelium-flag-hi::after {
+    content: '';
+    position: absolute;
+    top: 4px;
+    left: 6px;
+    width: 4px;
+    height: 4px;
+    border: 1px solid #000080;
+    border-radius: 50%;
+}
+
+.nelium-flag-nl {
+    background: linear-gradient(to bottom, #ae1c28 33%, #fff 33%, #fff 66%, #21468b 66%);
+}
+
+.nelium-flag-sv {
+    background: #006aa7;
+    position: relative;
+}
+
+.nelium-flag-sv::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 5px;
+    width: 2px;
+    height: 12px;
+    background: #fecc00;
+}
+
+.nelium-flag-sv::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 0;
+    width: 16px;
+    height: 2px;
+    background: #fecc00;
+}
+
+/* Health status colors */
+.nelium-health-good {
+    color: #10b981;
+}
+
+.nelium-health-warning {
+    color: #f59e0b;
+}
+
+.nelium-health-error {
+    color: #ef4444;
+}
+
+.nelium-health-issues {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.nelium-issue-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #ef4444;
+    margin-bottom: 4px;
+}
+
+.nelium-issue-item .dashicons {
+    font-size: 14px;
+    width: 14px;
+    height: 14px;
+}
+
+.nelium-admin-header {
+    background: #f1f1f1;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* Dashboard Layout */
+.nelium-dashboard-row {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.nelium-dashboard-col-4 {
+    flex: 0 0 calc(33.333% - 16px);
+}
+
+.nelium-dashboard-col-6 {
+    flex: 0 0 calc(50% - 12px);
+}
+
+.nelium-dashboard-col-8 {
+    flex: 0 0 calc(66.666% - 16px);
+}
+
+/* Modern Widgets */
+.nelium-widget {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.nelium-widget:hover {
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
+}
+
+.nelium-widget-header {
+    padding: 24px 24px 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.nelium-widget-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.nelium-widget-link {
+    color: #667eea;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nelium-widget-link:hover {
+    color: #5a67d8;
+}
+
+.nelium-widget-content {
+    padding: 0 24px 24px 24px;
+}
+
+.nelium-widget-controls select {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 14px;
+    background: white;
+}
+
+/* Chart Container */
+#nelium-translation-chart {
+    width: 100% !important;
+    height: 200px !important;
+}
+
+/* Language Statistics */
+.nelium-language-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.nelium-lang-stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nelium-lang-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nelium-lang-name {
+    font-weight: 500;
+    color: #374151;
+}
+
+.nelium-lang-progress {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    margin-left: 20px;
+}
+
+.nelium-progress-bar.small {
+    height: 6px;
+    width: 80px;
+}
+
+.nelium-lang-count {
+    font-size: 12px;
+    color: #6b7280;
+    font-weight: 500;
+    min-width: 30px;
+    text-align: right;
+}
+
+/* Activity Feed */
+.nelium-activity-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.nelium-activity-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #f9fafb;
+    transition: background 0.2s ease;
+}
+
+.nelium-activity-item:hover {
+    background: #f3f4f6;
+}
+
+.nelium-activity-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.nelium-activity-icon.translation {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.nelium-activity-icon.cache {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.nelium-activity-icon.settings {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.nelium-activity-content {
+    flex: 1;
+}
+
+.nelium-activity-title {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 4px;
+}
+
+.nelium-activity-meta {
+    font-size: 12px;
+    color: #6b7280;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nelium-activity-time {
+    font-style: italic;
+}
+
+/* Empty State */
+.nelium-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #6b7280;
+}
+
+.nelium-empty-state .dashicons {
+    font-size: 48px;
+    opacity: 0.3;
+    margin-bottom: 16px;
+}
+
+.nelium-empty-state p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Quick Actions Grid */
+.nelium-quick-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.nelium-quick-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 12px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    background: white;
+    text-decoration: none;
+    color: #374151;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.nelium-quick-action:hover {
+    border-color: #667eea;
+    color: #667eea;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+}
+
+.nelium-quick-action .dashicons {
+    font-size: 24px;
+    width: 24px;
+    height: 24px;
+}
+
+.nelium-quick-action:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.nelium-external-link {
+    position: relative;
+}
+
+.nelium-external-link::after {
+    content: '';
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 8px;
+    height: 8px;
+    background: #667eea;
+    border-radius: 50%;
+}
+
+/* Loading and feedback states for quick actions */
+.nelium-quick-action.nelium-loading {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.nelium-quick-action.nelium-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border: 2px solid #667eea;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: nelium-spin 1s linear infinite;
+}
+
+.nelium-quick-action.nelium-success {
+    border-color: #10b981;
+    color: #10b981;
+    background: #f0fdf4;
+}
+
+.nelium-quick-action.nelium-error {
+    border-color: #ef4444;
+    color: #ef4444;
+    background: #fef2f2;
+}
+
+@keyframes nelium-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive design */
+@media (max-width: 1200px) {
+    .nelium-dashboard-row {
+        flex-direction: column;
+    }
+    
+    .nelium-dashboard-col-4,
+    .nelium-dashboard-col-6,
+    .nelium-dashboard-col-8 {
+        flex: 1;
+    }
+    
+    .nelium-main-stats {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .nelium-main-stats {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .nelium-banner-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    
+    .nelium-banner-actions {
+        margin-left: 0;
+        width: 100%;
+        flex-direction: column;
+    }
+    
+    .nelium-quick-actions-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+    
+    .nelium-stat-card {
+        padding: 16px;
+    }
+    
+    .nelium-stat-number {
+        font-size: 28px;
+    }
+    
+    .nelium-widget {
+        margin-bottom: 16px;
+    }
+    
+    .nelium-widget-header {
+        padding: 16px 16px 0 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .nelium-widget-content {
+        padding: 0 16px 16px 16px;
+    }
+}
+
+/* Settings page improvements */
+.nelium-settings-section {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.nelium-settings-section h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: #1f2937;
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f3f4f6;
+}
+
+.nelium-form-table {
+    width: 100%;
+}
+
+.nelium-form-table th {
+    width: 200px;
+    padding: 16px 0;
+    vertical-align: top;
+    font-weight: 500;
+    color: #374151;
+}
+
+.nelium-form-table td {
+    padding: 16px 0;
+    vertical-align: top;
+}
+
+.nelium-form-table input[type="text"],
+.nelium-form-table input[type="password"],
+.nelium-form-table select,
+.nelium-form-table textarea {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+    width: 100%;
+    max-width: 400px;
+}
+
+.nelium-form-table input[type="text"]:focus,
+.nelium-form-table input[type="password"]:focus,
+.nelium-form-table select:focus,
+.nelium-form-table textarea:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.nelium-form-table .description {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #6b7280;
+    font-style: italic;
+}
+
+/* Language selector improvements */
+.nelium-languages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.nelium-language-card {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+    transition: all 0.2s ease;
+}
+
+.nelium-language-card:hover {
+    background: #f3f4f6;
+    border-color: #d1d5db;
+}
+
+.nelium-language-card.active {
+    background: #eff6ff;
+    border-color: #3b82f6;
+}
+
+.nelium-language-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.nelium-language-checkbox {
+    margin: 0;
+}
+
+.nelium-language-name {
+    font-weight: 500;
+    color: #374151;
+    flex: 1;
+}
+
+.nelium-language-code {
+    font-size: 12px;
+    color: #6b7280;
+    background: #f3f4f6;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.nelium-hreflang-input {
+    width: 100%;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+/* Button improvements */
+.button.nelium-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    color: white;
+    font-weight: 500;
+    padding: 8px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.button.nelium-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.button.nelium-secondary {
+    background: white;
+    border: 2px solid #e5e7eb;
+    color: #374151;
+    font-weight: 500;
+    padding: 6px 18px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.button.nelium-secondary:hover {
+    border-color: #667eea;
+    color: #667eea;
+}
+
+/* Settings page layout */
+.nelium-settings-container {
+    display: flex;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.nelium-settings-form {
+    flex: 1;
+}
+
+.nelium-settings-sidebar {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.nelium-settings-actions {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* Mobile responsive for settings */
+@media (max-width: 1024px) {
+    .nelium-settings-container {
+        flex-direction: column;
+    }
+    
+    .nelium-settings-sidebar {
+        width: 100%;
+    }
+    
+    .nelium-form-table th {
+        width: auto;
+        display: block;
+        padding-bottom: 8px;
+    }
+    
+    .nelium-form-table td {
+        display: block;
+        padding-top: 0;
+    }
+}
+
+.nelium-admin-sidebar {
+    float: right;
+    width: 300px;
+    margin-left: 20px;
+}
+
+.nelium-admin-box {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.nelium-admin-box h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nelium-languages-list {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    background: #fafafa;
+}
+
+.nelium-language-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    padding: 5px;
+    background: #fff;
+    border-radius: 3px;
+}
+
+.nelium-language-item label {
+    flex: 1;
+    margin-right: 10px;
+}
+
+.nelium-language-item input[type="text"] {
+    width: 60px;
+    margin-left: 10px;
+}
+
+.nelium-status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.nelium-status-active {
+    background-color: #46b450;
+}
+
+.nelium-status-inactive {
+    background-color: #dc3232;
+}
+
+.nelium-api-test-result {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.nelium-api-test-success {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.nelium-api-test-error {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+
+/* Status Banner */
+.nelium-status-banner {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.nelium-status-banner.warning {
+    border-left: 4px solid #dba617;
+    background: #fcf9e8;
+}
+
+.nelium-banner-content {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nelium-banner-content .dashicons {
+    font-size: 24px;
+    color: #dba617;
+}
+
+.nelium-banner-content h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.nelium-banner-content p {
+    margin: 0;
+    color: #646970;
+}
+
+.nelium-banner-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.nelium-banner-actions .button {
+    white-space: nowrap;
+}
+
+.nelium-banner-actions .button-secondary {
+    display: flex;
+    align-items: center;
+}
+
+/* Main Stats Grid */
+.nelium-main-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.nelium-stat-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nelium-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+.nelium-stat-card.primary {
+    border-left: 4px solid #0073aa;
+}
+
+.nelium-stat-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.nelium-stat-header .dashicons {
+    font-size: 20px;
+    color: #0073aa;
+}
+
+.nelium-stat-header h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #646970;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.nelium-stat-number {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1d2327;
+    margin-bottom: 8px;
+    line-height: 1;
+}
+
+.nelium-stat-number.nelium-health-good {
+    color: #00a32a;
+}
+
+.nelium-stat-number.nelium-health-warning {
+    color: #dba617;
+}
+
+.nelium-stat-number.nelium-health-error {
+    color: #d63638;
+}
+
+.nelium-stat-detail {
+    color: #646970;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.nelium-stat-progress {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nelium-progress-bar {
+    flex: 1;
+    height: 8px;
+    background: #f0f0f1;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.nelium-progress-bar.small {
+    height: 6px;
+}
+
+.nelium-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #0073aa, #005177);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.nelium-stat-trend {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.nelium-stat-trend.up {
+    color: #00a32a;
+}
+
+.nelium-stat-trend.down {
+    color: #d63638;
+}
+
+.nelium-stat-chart {
+    margin-top: 15px;
+}
+
+.nelium-language-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nelium-lang-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #646970;
+}
+
+.nelium-lang-item.more {
+    font-style: italic;
+    color: #8c8f94;
+}
+
+.nelium-flag {
+    width: 16px;
+    height: 12px;
+    border-radius: 2px;
+    background: #f0f0f1;
+    display: inline-block;
+    position: relative;
+}
+
+/* Flag styles - basic colored rectangles for demo */
+.nelium-flag-en { background: linear-gradient(to bottom, #012169 33%, #fff 33%, #fff 66%, #c8102e 66%); }
+.nelium-flag-de { background: linear-gradient(to bottom, #000 33%, #dd0000 33%, #dd0000 66%, #ffce00 66%); }
+.nelium-flag-fr { background: linear-gradient(to right, #0055a4 33%, #fff 33%, #fff 66%, #ef4135 66%); }
+.nelium-flag-es { background: linear-gradient(to bottom, #aa151b 25%, #f1bf00 25%, #f1bf00 75%, #aa151b 75%); }
+.nelium-flag-fi { background: linear-gradient(to right, #fff 37%, #003580 37%, #003580 63%, #fff 63%); }
+.nelium-flag-ms { background: linear-gradient(to bottom, #cc0001 50%, #fff 50%); }
+.nelium-flag-ko { background: #fff; }
+.nelium-flag-ta { background: linear-gradient(to bottom, #ff9933 33%, #fff 33%, #fff 66%, #138808 66%); }
+.nelium-flag-km { background: linear-gradient(to bottom, #032ea1 33%, #e4002b 33%, #e4002b 66%, #032ea1 66%); }
+
+.nelium-health-issues {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f1;
+}
+
+.nelium-issue-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #d63638;
+    margin-bottom: 4px;
+}
+
+.nelium-issue-item .dashicons {
+    font-size: 14px;
+}
+
+.nelium-quick-actions {
+    margin-bottom: 30px;
+}
+
+.nelium-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.nelium-action-button {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #23282d;
+    transition: all 0.3s ease;
+}
+
+.nelium-action-button:hover {
+    border-color: #0073aa;
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.nelium-action-button .dashicons {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* Cache Manager Styles */
+.nelium-cache-manager {
+    max-width: 800px;
+}
+
+.nelium-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.nelium-stat-item {
+    text-align: center;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 6px;
+}
+
+.nelium-stat-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 28px;
+    color: #0073aa;
+}
+
+.nelium-stat-item p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.nelium-actions-list {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+/* Dashboard Layout */
+.nelium-dashboard-row {
+    display: grid;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* Two-column layout for desktop */
+@media (min-width: 1024px) {
+    .nelium-dashboard-row {
+        grid-template-columns: 2fr 1fr;
+    }
+    
+    .nelium-dashboard-col-8 {
+        grid-column: 1;
+    }
+    
+    .nelium-dashboard-col-6 {
+        grid-column: 1;
+    }
+    
+    .nelium-dashboard-col-4 {
+        grid-column: 2;
+    }
+}
+
+/* Single column for mobile/tablet */
+@media (max-width: 1023px) {
+    .nelium-dashboard-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .nelium-dashboard-col-8,
+    .nelium-dashboard-col-6,
+    .nelium-dashboard-col-4 {
+        grid-column: 1;
+    }
+    
+    .nelium-main-stats {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    
+    .nelium-quick-actions-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Widget Styles */
+.nelium-widget {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.1);
+    overflow: hidden;
+}
+
+.nelium-widget-header {
+    padding: 20px 24px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.nelium-widget-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.nelium-widget-link {
+    font-size: 13px;
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.nelium-widget-link:hover {
+    text-decoration: underline;
+}
+
+.nelium-widget-controls select {
+    font-size: 13px;
+    padding: 4px 8px;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+}
+
+.nelium-widget-content {
+    padding: 0 24px 24px;
+}
+
+/* Language Stats */
+.nelium-language-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nelium-lang-stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+
+.nelium-lang-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nelium-lang-name {
+    font-size: 13px;
+    color: #1d2327;
+    font-weight: 500;
+}
+
+.nelium-lang-progress {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    margin-left: 15px;
+}
+
+.nelium-lang-count {
+    font-size: 12px;
+    color: #646970;
+    min-width: 30px;
+    text-align: right;
+}
+
+/* Activity Feed */
+.nelium-activity-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.nelium-activity-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.nelium-activity-item:last-child {
+    border-bottom: none;
+}
+
+.nelium-activity-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.nelium-activity-icon.translation {
+    background: #e7f3ff;
+    color: #0073aa;
+}
+
+.nelium-activity-icon.cache {
+    background: #f0f6ff;
+    color: #3858e9;
+}
+
+.nelium-activity-icon.settings {
+    background: #f6f7f7;
+    color: #646970;
+}
+
+.nelium-activity-icon .dashicons {
+    font-size: 16px;
+}
+
+.nelium-activity-content {
+    flex: 1;
+}
+
+.nelium-activity-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1d2327;
+    margin-bottom: 4px;
+}
+
+.nelium-activity-meta {
+    font-size: 12px;
+    color: #646970;
+    line-height: 1.4;
+}
+
+.nelium-activity-time {
+    font-style: italic;
+    color: #8c8f94;
+}
+
+/* Quick Actions Grid */
+.nelium-quick-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+}
+
+.nelium-quick-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 12px;
+    background: #f8f9fa;
+    border: 1px solid #e1e5e9;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #1d2327;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.nelium-quick-action:hover {
+    background: #e7f3ff;
+    border-color: #0073aa;
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.nelium-quick-action .dashicons {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.nelium-quick-action.nelium-external-link {
+    background: #e7f3ff;
+    border-color: #b3d9ff;
+}
+
+.nelium-quick-action.nelium-external-link:hover {
+    background: #cce7ff;
+    border-color: #0073aa;
+}
+
+/* Empty State */
+.nelium-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #646970;
+}
+
+.nelium-empty-state .dashicons {
+    font-size: 48px;
+    color: #c3c4c7;
+    margin-bottom: 16px;
+}
+
+.nelium-empty-state p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Chart Container */
+#nelium-translation-chart {
+    max-height: 300px;
+}
+
+/* Tools Styles */
+.nelium-tools {
+    max-width: 800px;
+}
+
+.nelium-tool-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.nelium-tool-section h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #23282d;
+}
+
+.nelium-tool-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+/* SEO Integration Styles */
+.nelium-seo-integration {
+    max-width: 800px;
+}
+
+.nelium-status-good {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 4px;
+    color: #155724;
+}
+
+.nelium-status-warning {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 4px;
+    color: #856404;
+}
+
+.nelium-status-good .dashicons,
+.nelium-status-warning .dashicons {
+    margin-right: 10px;
+}
+
+.nelium-feature-list {
+    margin-top: 15px;
+}
+
+.nelium-feature-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.nelium-feature-item:last-child {
+    border-bottom: none;
+}
+
+.nelium-feature-item .dashicons {
+    margin-right: 10px;
+    color: #46b450;
+}
+
+/* Translations Manager Styles */
+.nelium-translations-manager {
+    max-width: 1000px;
+}
+
+.nelium-translations-filters {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 6px;
+}
+
+.nelium-translations-filters select {
+    min-width: 150px;
+}
+
+/* Additional responsive fixes */
+@media (max-width: 782px) {
+    .nelium-admin-sidebar {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    
+    .nelium-main-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .nelium-actions-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .nelium-actions-list {
+        flex-direction: column;
+    }
+    
+    .nelium-tool-actions {
+        flex-direction: column;
+    }
+    
+    .nelium-translations-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .nelium-banner-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .nelium-banner-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    .nelium-stat-card {
+        padding: 16px;
+    }
+    
+    .nelium-widget-header {
+        padding: 16px 20px 0;
+    }
+    
+    .nelium-widget-content {
+        padding: 0 20px 20px;
+    }
+}
+
+/* Fix potential conflicts and ensure clean layout */
+.nelium-dashboard .button {
+    font-size: 13px;
+    height: auto;
+    padding: 8px 16px;
+    line-height: 1.4;
+    border: 1px solid #c3c4c7;
+    text-decoration: none;
+}
+
+.nelium-dashboard .button:hover {
+    border-color: #8c8f94;
+}
+
+.nelium-dashboard .button-primary {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+}
+
+.nelium-dashboard .button-primary:hover {
+    background: #135e96;
+    border-color: #135e96;
+}
+
+.nelium-dashboard .button-secondary {
+    background: #f6f7f7;
+    border-color: #c3c4c7;
+    color: #2c3338;
+}
+
+.nelium-dashboard .button-secondary:hover {
+    background: #f0f0f1;
+    border-color: #8c8f94;
+}
+
+.nelium-dashboard .button .dashicons {
+    vertical-align: middle;
+    line-height: 1;
+}
+
+/* Ensure proper spacing and clear floats */
+.nelium-dashboard {
+    clear: both;
+    overflow: hidden;
+}
+
+.nelium-dashboard::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.nelium-dashboard h1 {
+    margin-bottom: 20px;
+    clear: both;
+}
+
+.nelium-dashboard h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.nelium-dashboard h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Prevent WordPress admin conflicts */
+.nelium-dashboard .form-table {
+    margin: 0;
+}
+
+.nelium-dashboard .wrap {
+    margin: 0;
+}
